@@ -1,2 +1,2 @@
 PUBLIC LINK OF XMIND MAP - SOFTWARE PROCESSES
-http://www.xmind.net/m/38rT
+http://www.xmind.net/m/CKmh
